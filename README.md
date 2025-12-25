@@ -112,3 +112,66 @@ git diff
 ```bash
 git diff --staged
 ```
+
+### Работа с ветками
+#### Концепция ветвления
+Ветки в Git — это указатели на определённые коммиты в истории проекта.
+Ветвление позволяет разрабатывать функции параллельно, не мешая основной разработке. 
+По умолчанию Git создаёт ветку `main` (или `master` в старых версиях).
+
+### Основные команды для работы с ветками
+#### Просмотр веток:
+локальные ветки
+```bash
+git branch
+```
+
+все ветки (включая удалённые)
+```bash
+git branch -a
+```
+
+#### Создание ветки:
+```bash
+git branch feature-name
+```
+
+#### Переключение между ветками:
+```bash
+git checkout feature-name
+```
+
+новая команда (Git 2.23+)
+```bash
+git switch feature-name
+```
+
+#### Создание ветки и переключение:
+```bash
+git checkout -b feature-name
+```
+
+```bash
+git switch -c feature-name
+```
+
+#### Слияние веток:
+```bash
+git checkout main
+```
+
+```bash
+git merge feature-name
+```
+
+#### Удаление ветки:
+безопасное удаление
+```bash
+git branch -d feature-name
+```
+
+принудительное удаление
+```bash
+git branch -D feature-name
+```
+
